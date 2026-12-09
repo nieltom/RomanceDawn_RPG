@@ -1,0 +1,2 @@
+Conforme combinado prefiamente o projeto consiste em um rpg top-down com sistema de batalha ao inves de um jogo de plataforma.
+Foi muito gratificante conseguir realizar este projeto mesmo que seja apenas um pedacinho do que eu almejava, com certeza darei sequencia no projeto posteriormente.
